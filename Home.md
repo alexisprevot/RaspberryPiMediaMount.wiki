@@ -2,8 +2,9 @@ Welcome to the RaspberryPiMediaMount wiki!
 
 This script is for mount some media as usb key, usb HD or for french a Freebox HD.
 
-First, you need to create your usb folder :
+First, you need to create your usb and freebox folder :
 `mkdir /media/{you_usb_name}`
+`mkdir /media/freebox`
 
 then, just copy the script into your /etc/init.d/ folder : 
 `cp {script_path} /etc/init.d/`
