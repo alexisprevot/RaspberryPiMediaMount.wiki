@@ -14,3 +14,4 @@ run :
 after that, you should restart your Raspberry Pi : 
 `sudo shutdown -r now`
 
+For the freebox, you should add the line : `//mafreebox.freebox.fr/Disque\040dur /media/freebox cifs _netdev,rw,users,iocharset=utf8,uid=1000,sec=ntlm,file_mode=0777,dir_mode=0777 0 0` into /etc/fstab
